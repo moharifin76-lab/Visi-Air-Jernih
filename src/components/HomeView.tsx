@@ -100,8 +100,8 @@ export function HomeView({
           <div className="lg:col-span-5 relative min-h-[240px] lg:min-h-full bg-slate-100 border-t lg:border-t-0 lg:border-l border-slate-200">
             {!heroImgError ? (
               <img
-                src="/src/assets/images/hero_river_school_1795852499046.jpg"
-                alt="Ilustrasi sungai keruh di belakang sekolah SMP"
+                src="/src/assets/images/real_murky_river_school_1795919220955.jpg"
+                alt="Foto nyata sungai keruh di belakang sekolah SMP"
                 referrerPolicy="no-referrer"
                 onError={() => setHeroImgError(true)}
                 className="w-full h-full object-cover"
